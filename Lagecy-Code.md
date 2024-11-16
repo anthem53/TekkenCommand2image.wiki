@@ -1,4 +1,5 @@
 # Option. 특정 값을 참조하여 로직 적용하는 예시.
+```
 const ARROW_COLOR = "arrowColor"
 let option_arrow_color = "white"
 /**
@@ -37,3 +38,5 @@ function setArrowColor(option_arrow_color){
     setArrowTable(getArrowTableTable()[option_arrow_color])
     $('input[name='+ARROW_COLOR+']:input[value="'+option_arrow_color+'"]').attr("checked", true);	// 선택	
 }
+
+```
