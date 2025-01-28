@@ -3,7 +3,7 @@
 - - -
 
 # 사이트 이용방법
-[사이트 이용방법](https://github.com/anthem53/TekkenCommand2image/wiki/%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%9D%B4%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+[사이트 이용방법 링크](https://github.com/anthem53/TekkenCommand2image/wiki/%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%9D%B4%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 
 # 최근 업데이트 내역 
 ## 2024 11월
